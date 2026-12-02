@@ -33,27 +33,27 @@ x install rainfrog
 ## 发布
 
 - **最新版本**: `v0.4.7` (2026-11-11)
-- **最近提交**: 2026-11-20
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 20 个
 
 ## 流行度
 
-- **Star**: 5,424 · **Fork**: 102 · **开放 issue**: 103 · **贡献者**: 22
+- **Star**: 5,428 · **Fork**: 103 · **开放 issue**: 104 · **贡献者**: 22
 
 ## 累计统计
 
-- **发布数**: 63 · **已合并 PR**: 250 · **开放 PR**: 4 · **已关闭 issue**: 88 · **开放 issue**: 15 · **提交数**: 366
+- **发布数**: 63 · **已合并 PR**: 251 · **开放 PR**: 5 · **已关闭 issue**: 88 · **开放 issue**: 16 · **提交数**: 367
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 8 | 2 | 2 | 2 | 7 |
-| last60d | 2026-10-01 | 1 | 10 | 3 | 2 | 3 | 10 |
-| 90d | 2026-09-01 | 2 | 15 | 3 | 2 | 3 | 15 |
-| last180d | 2026-06-03 | 9 | 54 | 4 | 6 | 4 | 53 |
-| 360d | 2025-12-05 | 17 | 96 | 4 | 20 | 5 | 95 |
-| last720d | 2024-12-10 | 34 | 163 | 4 | 54 | 10 | 175 |
+| 30d | 2026-11-02 | 1 | 8 | 3 | 2 | 3 | 8 |
+| last60d | 2026-10-03 | 1 | 11 | 4 | 2 | 4 | 11 |
+| 90d | 2026-09-03 | 2 | 16 | 4 | 2 | 4 | 16 |
+| last180d | 2026-06-05 | 9 | 54 | 5 | 6 | 5 | 54 |
+| 360d | 2025-12-07 | 17 | 97 | 5 | 20 | 6 | 96 |
+| last720d | 2024-12-12 | 34 | 164 | 5 | 54 | 11 | 176 |
 
 ## Release 资产
 
@@ -80,6 +80,16 @@ x install rainfrog
 | [rainfrog-v0.4.7-x86_64-unknown-linux-musl.sha256](https://github.com/achristmascarl/rainfrog/releases/download/v0.4.7/rainfrog-v0.4.7-x86_64-unknown-linux-musl.sha256) | 115 B | `native/linux/x64/musl` |
 | [rainfrog-v0.4.7-x86_64-unknown-linux-musl.tar.gz](https://github.com/achristmascarl/rainfrog/releases/download/v0.4.7/rainfrog-v0.4.7-x86_64-unknown-linux-musl.tar.gz) | 8.8 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/rainfrog) 上共有 **16** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.4.7` | ✅ latest |
+| Homebrew | `0.4.7` | ✅ latest |
+| Nix unstable | `0.4.7` | ✅ latest |
+
 ## 改进这些数据
 
 rainfrog 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `rainfrog` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -89,4 +99,4 @@ rainfrog 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T06:40:13Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T20:28:17Z._
