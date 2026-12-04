@@ -38,7 +38,7 @@ Total: **17,286** lines of code across **49** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,431 · **Forks**: 103 · **Open issues**: 104 · **Contributors**: 22
+- **Stars**: 5,433 · **Forks**: 103 · **Open issues**: 104 · **Contributors**: 22
 
 ## Totals (cumulative)
 
@@ -89,4 +89,4 @@ Install metadata for rainfrog lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:04:34Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T13:22:22Z._
