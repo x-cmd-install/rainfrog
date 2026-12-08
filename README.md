@@ -38,7 +38,7 @@ Total: **17,286** lines of code across **49** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,434 · **Forks**: 104 · **Open issues**: 105 · **Contributors**: 22
+- **Stars**: 5,436 · **Forks**: 104 · **Open issues**: 105 · **Contributors**: 22
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **17,286** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 1 | 5 | 3 | 1 | 3 | 2 |
-| last60d | 2026-10-08 | 1 | 11 | 4 | 2 | 4 | 10 |
-| 90d | 2026-09-08 | 2 | 16 | 4 | 2 | 5 | 16 |
-| last180d | 2026-06-10 | 9 | 54 | 5 | 5 | 6 | 54 |
-| 360d | 2025-12-12 | 16 | 94 | 5 | 20 | 7 | 92 |
-| last720d | 2024-12-17 | 34 | 164 | 5 | 54 | 12 | 176 |
+| 30d | 2026-11-08 | 1 | 5 | 3 | 1 | 3 | 2 |
+| last60d | 2026-10-09 | 1 | 11 | 4 | 2 | 4 | 10 |
+| 90d | 2026-09-09 | 2 | 16 | 4 | 2 | 5 | 16 |
+| last180d | 2026-06-11 | 9 | 54 | 5 | 5 | 6 | 54 |
+| 360d | 2025-12-13 | 16 | 94 | 5 | 20 | 7 | 92 |
+| last720d | 2024-12-18 | 34 | 164 | 5 | 54 | 12 | 176 |
 
 ## Release assets
 
@@ -80,6 +80,16 @@ Total: **17,286** lines of code across **49** files in the top 5 languages.
 | [rainfrog-v0.4.7-x86_64-unknown-linux-musl.sha256](https://github.com/achristmascarl/rainfrog/releases/download/v0.4.7/rainfrog-v0.4.7-x86_64-unknown-linux-musl.sha256) | 115 B | `native/linux/x64/musl` |
 | [rainfrog-v0.4.7-x86_64-unknown-linux-musl.tar.gz](https://github.com/achristmascarl/rainfrog/releases/download/v0.4.7/rainfrog-v0.4.7-x86_64-unknown-linux-musl.tar.gz) | 8.8 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/rainfrog). **10** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.4.7` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `0.4.7` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for rainfrog lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `rainfrog` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +99,4 @@ Install metadata for rainfrog lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T06:40:47Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:04:53Z._
