@@ -1,41 +1,34 @@
-- repo: homebrew
+- repo: nix_stable_24_11
   srcname: rainfrog
   visiblename: rainfrog
-  version: HEAD
+  version: 0.2.9
   origversion: null
-  status: rolling
-  summary: Database management TUI for PostgreSQL/MySQL/SQLite
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: rainfrog
-  binname: rainfrog
-  visiblename: rainfrog
-  version: 0.4.7
-  origversion: 0.4.7-1
-  status: newest
-  summary: A database management TUI for Postgres
+  status: outdated
+  summary: A database management TUI for postgres
+  maintainers:
+    - patka@patka.dev
   licenses:
     - MIT
-- repo: manjaro_testing
-  subrepo: extra
+- repo: nix_stable_25_05
   srcname: rainfrog
-  binname: rainfrog
   visiblename: rainfrog
-  version: 0.4.7
-  origversion: 0.4.7-1
-  status: newest
-  summary: A database management TUI for Postgres
+  version: 0.3.1
+  origversion: null
+  status: outdated
+  summary: A database management TUI for postgres
+  maintainers:
+    - patka@patka.dev
   licenses:
     - MIT
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: nix_stable_25_11
   srcname: rainfrog
-  binname: rainfrog
   visiblename: rainfrog
-  version: 0.4.7
-  origversion: 0.4.7-1
-  status: newest
-  summary: A database management TUI for Postgres
+  version: 0.3.10
+  origversion: null
+  status: outdated
+  summary: Database management TUI for postgres
+  maintainers:
+    - patka@patka.dev
   licenses:
     - MIT
 - repo: altsisyphus
@@ -91,37 +84,44 @@
   origversion: null
   status: newest
   summary: Database management TUI for PostgreSQL/MySQL/SQLite
-- repo: nix_stable_24_11
+- repo: homebrew
   srcname: rainfrog
   visiblename: rainfrog
-  version: 0.2.9
+  version: HEAD
   origversion: null
-  status: outdated
-  summary: A database management TUI for postgres
-  maintainers:
-    - patka@patka.dev
+  status: rolling
+  summary: Database management TUI for PostgreSQL/MySQL/SQLite
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: rainfrog
+  binname: rainfrog
+  visiblename: rainfrog
+  version: 0.4.7
+  origversion: 0.4.7-1
+  status: newest
+  summary: A database management TUI for Postgres
   licenses:
     - MIT
-- repo: nix_stable_25_05
+- repo: manjaro_testing
+  subrepo: extra
   srcname: rainfrog
+  binname: rainfrog
   visiblename: rainfrog
-  version: 0.3.1
-  origversion: null
-  status: outdated
-  summary: A database management TUI for postgres
-  maintainers:
-    - patka@patka.dev
+  version: 0.4.7
+  origversion: 0.4.7-1
+  status: newest
+  summary: A database management TUI for Postgres
   licenses:
     - MIT
-- repo: nix_stable_25_11
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: rainfrog
+  binname: rainfrog
   visiblename: rainfrog
-  version: 0.3.10
-  origversion: null
-  status: outdated
-  summary: Database management TUI for postgres
-  maintainers:
-    - patka@patka.dev
+  version: 0.4.7
+  origversion: 0.4.7-1
+  status: newest
+  summary: A database management TUI for Postgres
   licenses:
     - MIT
 - repo: nix_stable_26_05
