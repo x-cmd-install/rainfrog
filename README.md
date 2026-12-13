@@ -48,12 +48,12 @@ Total: **17,286** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 2 | 2 | 1 | 2 | 2 |
-| last60d | 2026-10-13 | 1 | 10 | 4 | 2 | 4 | 10 |
-| 90d | 2026-09-13 | 2 | 16 | 4 | 2 | 5 | 16 |
-| last180d | 2026-06-15 | 9 | 54 | 5 | 5 | 6 | 54 |
-| 360d | 2025-12-17 | 16 | 91 | 5 | 17 | 7 | 92 |
-| last720d | 2024-12-22 | 34 | 164 | 5 | 54 | 12 | 176 |
+| 30d | 2026-11-13 | 0 | 2 | 2 | 1 | 2 | 2 |
+| last60d | 2026-10-14 | 1 | 10 | 4 | 2 | 4 | 10 |
+| 90d | 2026-09-14 | 2 | 16 | 4 | 2 | 5 | 15 |
+| last180d | 2026-06-16 | 9 | 54 | 5 | 5 | 6 | 50 |
+| 360d | 2025-12-18 | 15 | 91 | 5 | 17 | 7 | 92 |
+| last720d | 2024-12-23 | 34 | 164 | 5 | 54 | 12 | 176 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for rainfrog lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T13:55:50Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T12:00:08Z._
