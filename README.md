@@ -38,7 +38,7 @@ Total: **17,286** lines of code across **49** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,439 · **Forks**: 104 · **Open issues**: 105 · **Contributors**: 22
+- **Stars**: 5,440 · **Forks**: 104 · **Open issues**: 105 · **Contributors**: 22
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **17,286** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 2 | 2 | 1 | 2 | 2 |
-| last60d | 2026-10-17 | 1 | 10 | 4 | 2 | 4 | 10 |
-| 90d | 2026-09-17 | 2 | 15 | 4 | 2 | 5 | 15 |
-| last180d | 2026-06-19 | 8 | 50 | 5 | 5 | 6 | 50 |
-| 360d | 2025-12-21 | 15 | 91 | 5 | 17 | 7 | 92 |
-| last720d | 2024-12-26 | 34 | 164 | 5 | 54 | 12 | 176 |
+| 30d | 2026-11-17 | 0 | 2 | 2 | 1 | 2 | 2 |
+| last60d | 2026-10-18 | 1 | 10 | 4 | 2 | 4 | 10 |
+| 90d | 2026-09-18 | 2 | 15 | 4 | 2 | 5 | 15 |
+| last180d | 2026-06-20 | 8 | 50 | 5 | 5 | 6 | 50 |
+| 360d | 2025-12-22 | 15 | 91 | 5 | 17 | 7 | 92 |
+| last720d | 2024-12-27 | 34 | 164 | 5 | 54 | 12 | 176 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for rainfrog lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:16:26Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T04:55:26Z._
